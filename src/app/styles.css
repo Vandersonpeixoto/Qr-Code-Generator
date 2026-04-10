@@ -1,0 +1,219 @@
+﻿
+*{
+  font-family: Poppins, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #dbeafe, #add0ff);
+  gap: 32px;
+}
+
+.title-container {
+  position: relative;
+}
+
+.page-title {
+  font-weight: 600;
+  text-align: center;
+  font-size: 32px;
+}
+
+.page-title span {
+  color: #4f46e5;
+}
+
+.arrow-detail {
+  position: absolute;
+  right: -90px;
+  height: 130px;
+  top: 50px;
+  transform: rotate(-10deg);
+}
+
+.qr-code-container {
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  display: flex;
+  width: 700px;
+  gap: 12px;
+}
+
+.qr-code,
+.qr-code-customization {
+  background-color: #ffffff;
+  padding: 18px;
+  border-radius: 12px;
+  width: 50%;
+}
+
+.qr-code {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.link-input {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.link-input label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.link-input input {
+  padding: 10px;
+  border-radius: 8px;
+  border: solid 1px #e2e8f0;
+}
+
+.link-input input:focus {
+  outline: 1px solid #4f46e5;
+}
+
+.qr-code-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.qr-code-customization {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 9px;
+}
+
+.customization-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.input-container.colors {
+  flex-direction: row;
+  gap: 32px;
+  align-items: flex-end;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+}
+
+.input-box label {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.input-color {
+  border: none;
+  background-color: transparent;
+  height: 40px;
+  width: 100%;
+  cursor: pointer;
+  padding: 0;
+}
+
+.input-file {
+  opacity: 0;
+  position: absolute;
+  cursor: pointer;
+  z-index: 2;
+  height: 60px;
+}
+
+.input-file-button {
+  position: relative;
+  z-index: 1;
+  background-color: #4f46e5;
+  border-radius: 8px;
+  border: none;
+  padding: 8px 12px;
+  color: #ffffff;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  width: fit-content;
+}
+
+#logoSize {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  appearance: none;
+  background-image: url("/public/chevron-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 18px;
+}
+
+#logoSize:focus {
+  outline: 1px solid #4f46e5;
+}
+
+.download-button {
+  background-color: #4f46e5;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.download-button:hover {
+  background-color: #4338ca;
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    padding: 32px 5%;
+    gap: 16px;
+  }
+
+  .arrow-detail {
+    display: none;
+  }
+
+  .qr-code-container {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .qr-code,
+  .qr-code-customization {
+    width: 100%;
+  }
+
+  .input-container.colors {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
